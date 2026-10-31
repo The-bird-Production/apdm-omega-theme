@@ -10896,11 +10896,26 @@ h1, h2, h3, .h1, .h2, .h3,
   position: sticky;
   top: 0;
   z-index: 1030;
-  background: rgba(var(--apdm-veil), .94);
-  backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--apdm-line);
   padding-block: .5rem;
 }
+/* Le flou est porté par un pseudo-élément : un backdrop-filter posé sur
+   .apdm-nav elle-même ferait du header le bloc conteneur du menu mobile
+   (position: fixed), qui serait alors coincé dans les ~64px du header. */
+.apdm-nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(var(--apdm-veil), .94);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+/* Menu ouvert : le header (z-index 1030) doit passer au-dessus du voile
+   gris de Bootstrap (.offcanvas-backdrop, z-index 1040, ajouté dans <body>),
+   sinon le voile recouvre le menu et bloque les clics. */
+.apdm-nav:has(.offcanvas.show, .offcanvas.showing, .offcanvas.hiding) { z-index: 1046; }
 .apdm-nav__inner { gap: 1rem; flex-wrap: nowrap; }
 .apdm-brand { display: flex; align-items: center; gap: .6rem; margin-right: auto; text-decoration: none; }
 .apdm-brand__logo { width: 46px; height: 46px; object-fit: contain; }
@@ -10934,6 +10949,11 @@ h1, h2, h3, .h1, .h2, .h3,
 .apdm-nav__book { padding: .5em 1.1em; }
 .apdm-nav__toggler { border: 1px solid var(--apdm-line); border-radius: 12px; padding: .35rem .5rem; }
 .apdm-nav .offcanvas { background: var(--apdm-paper); }
+@media (max-width: 1399.98px) {
+  .apdm-nav .offcanvas { width: min(400px, 86vw); }
+  .apdm-nav .offcanvas-header { border-bottom: 1px solid var(--apdm-line); }
+  .apdm-nav .offcanvas-body { padding-top: .25rem; }
+}
 @media (max-width: 1399.98px) {
   .apdm-nav__links .nav-link { font-size: 1.15rem; padding-block: .7rem !important; border-bottom: 1px solid var(--apdm-line); }
 }

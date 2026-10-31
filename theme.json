@@ -3,7 +3,7 @@
   "name": "Au Pied du Morclan",
   "description": "Thème pour le meublé de tourisme Au Pied du Morclan (Châtel) — refonte 2026 : design clair, mode hiver/été, bannière vidéo, avis.",
   "version": "3.0.0",
-  "author": "Faynix & Faustine Guillaume",
+  "author": "Faynix",
   "config": {
     "fonts": {
       "body": "Figtree, system-ui, sans-serif",

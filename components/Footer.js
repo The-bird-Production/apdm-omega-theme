@@ -80,7 +80,7 @@ export default function Footer() {
         <div className="container apdm-footer__bottom">
           <span>© Au Pied du Morclan · N° d&apos;enregistrement {REGISTRATION}</span>
           <span>
-            Site réalisé par <a href="https://thebirdproduction.fr/">The bird production</a> · Design Faustine Guillaume
+            Site réalisé par <a href="https://thebirdproduction.fr/">The bird production</a>
           </span>
         </div>
       </footer>
