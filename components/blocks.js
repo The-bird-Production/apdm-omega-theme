@@ -11,6 +11,7 @@
 //                    hiver OU qu'en été (bouton ❄/☀ du header)
 //   - apdmSteps    : étapes de réservation
 //   - apdmReviews  : notes Airbnb / Google + cartes d'avis
+//   - apdmTotora   : widget de réservation Tot-Ora (calendrier + tunnel)
 //
 // Tous les réglages sont des props texte, éditables directement dans
 // l'éditeur (un petit formulaire s'affiche sous le bloc en mode édition).
@@ -122,7 +123,11 @@ function PropFields({ block, editor, fields }) {
 /* ------------------------------------------------------------------ */
 /* apdmHero */
 
-const BOOKING_URL = 'https://au-pied-du-morclan-chatel.amenitiz.io/fr/booking/room';
+// Par défaut, le bouton de la bannière descend jusqu'au widget Tot-Ora de la
+// page d'accueil (bloc apdmBand avec l'ancre « reserver »). Une URL complète
+// (https://…) affiche à la place l'ancien formulaire de dates, qui ouvre
+// cette URL dans un nouvel onglet.
+const BOOKING_URL = '#reserver';
 
 function Hero({ block, editor }) {
   const p = block.props;
@@ -131,9 +136,11 @@ function Hero({ block, editor }) {
   useEffect(() => { initSeason(); }, []);
 
   const facts = parseLines(p.facts);
+  const bookingUrl = p.bookingUrl || BOOKING_URL;
+  const isAnchor = !/^https?:\/\//i.test(bookingUrl);
   const onSubmit = (e) => {
     e.preventDefault();
-    window.open(p.bookingUrl || BOOKING_URL, '_blank', 'noopener');
+    window.open(bookingUrl, '_blank', 'noopener');
   };
 
   return (
@@ -159,6 +166,12 @@ function Hero({ block, editor }) {
               {facts.map((f, i) => <li key={i} className={seasonClass(f.season).trim() || undefined}>{f.parts[0]}</li>)}
             </ul>
           )}
+          {isAnchor ? (
+            <div className="apdm-hero-cta">
+              <a className="btn btn-primary" href={bookingUrl}>{p.ctaLabel || 'Voir les disponibilités et les prix'}</a>
+              {p.bookingNote && <p>{p.bookingNote}</p>}
+            </div>
+          ) : (
           <form className="apdm-booker" onSubmit={onSubmit} aria-label="Vérifier les disponibilités">
             <label>Arrivée<input type="date" name="arrivee" /></label>
             <label>Départ<input type="date" name="depart" /></label>
@@ -170,6 +183,7 @@ function Hero({ block, editor }) {
             <button type="submit" className="btn btn-primary">Voir les disponibilités</button>
             {p.bookingNote && <p className="apdm-booker__note">{p.bookingNote}</p>}
           </form>
+          )}
         </div>
         {p.ratingValue && (
           <a className="apdm-rating" href="#avis">
@@ -192,7 +206,8 @@ function Hero({ block, editor }) {
           ['videoUrl', 'Vidéo hiver (URL .webm/.mp4)'],
           ['posterUrl', 'Image hiver / poster vidéo'],
           ['summerImageUrl', 'Image été'],
-          ['bookingUrl', 'Lien de réservation'],
+          ['bookingUrl', 'Réservation : ancre (#reserver) ou URL externe'],
+          ['ctaLabel', 'Texte du bouton (si ancre)'],
           ['bookingNote', 'Note sous le formulaire'],
           ['ratingValue', 'Note (ex. 4,96 / 5)'],
           ['ratingLabel', 'Légende de la note'],
@@ -216,6 +231,7 @@ const apdmHero = createReactBlockSpec(
       posterUrl: { default: '/themes/apdm/img/2026/poster.jpg' },
       summerImageUrl: { default: '/themes/apdm/img/2026/ete.jpg' },
       bookingUrl: { default: BOOKING_URL },
+      ctaLabel: { default: 'Voir les disponibilités et les prix' },
       bookingNote: { default: '' },
       ratingValue: { default: '' },
       ratingLabel: { default: '' },
@@ -378,6 +394,76 @@ const apdmReviews = createReactBlockSpec(
   }
 );
 
+/* ------------------------------------------------------------------ */
+/* apdmTotora : widget de réservation Tot-Ora.
+   Équivaut au code d'intégration fourni par Tot-Ora :
+     <div data-stayora-widget="wdg_…"></div>
+     <script src="https://book.tot-ora.fr/widget.js" async></script>
+   Le script ne s'exécute pas s'il est simplement écrit dans le JSX : on
+   l'ajoute donc à la page au montage du bloc. widget.js ne cherche les
+   emplacements qu'à son exécution, d'où un nouveau <script> à chaque
+   montage (il ignore ceux déjà montés, data-stayora-mounted). */
+
+const TOTORA_ORIGIN = 'https://book.tot-ora.fr';
+const TOTORA_ID = /^wdg_[A-Za-z0-9_-]{10,40}$/;
+
+function TotoraBlock({ block, editor }) {
+  const p = block.props;
+  const editable = editor.isEditable;
+  const valid = TOTORA_ID.test(p.widgetId || '');
+  const origin = (p.origin || TOTORA_ORIGIN).replace(/\/+$/, '');
+
+  useEffect(() => {
+    if (editable || !valid || typeof document === 'undefined') return;
+    const s = document.createElement('script');
+    s.src = `${origin}/widget.js`;
+    s.async = true;
+    s.setAttribute('data-apdm-totora', '1');
+    document.body.appendChild(s);
+  }, [editable, valid, origin, p.widgetId]);
+
+  return (
+    <div className="apdm-totora">
+      {editable ? (
+        <div className="apdm-totora__placeholder">
+          <b>Widget de réservation Tot-Ora</b>
+          <span>{valid ? `Identifiant ${p.widgetId} : le calendrier s'affiche sur le site publié.` : 'Renseignez l\'identifiant du widget (wdg_…).'}</span>
+        </div>
+      ) : valid ? (
+        <div data-stayora-widget={p.widgetId} />
+      ) : null}
+      {valid && p.fallbackLabel && (
+        <p className="apdm-totora__fallback">
+          Le calendrier ne s'affiche pas ?{' '}
+          <a href={`${origin}/embed/${encodeURIComponent(p.widgetId)}`} target="_blank" rel="noopener noreferrer">{p.fallbackLabel}</a>
+        </p>
+      )}
+      <PropFields
+        block={block}
+        editor={editor}
+        fields={[
+          ['widgetId', 'Identifiant du widget (wdg_…)'],
+          ['origin', 'Domaine de réservation'],
+          ['fallbackLabel', 'Lien de secours (vide = masqué)'],
+        ]}
+      />
+    </div>
+  );
+}
+
+const apdmTotora = createReactBlockSpec(
+  {
+    type: 'apdmTotora',
+    propSchema: {
+      widgetId: { default: 'wdg_jTbIstseH4E_hs_J' },
+      origin: { default: TOTORA_ORIGIN },
+      fallbackLabel: { default: 'Ouvrir la réservation' },
+    },
+    content: 'none',
+  },
+  { render: (props) => <TotoraBlock {...props} /> }
+);
+
 export default {
   apdmHero: apdmHero(),
   apdmFacts: apdmFacts(),
@@ -385,4 +471,5 @@ export default {
   apdmSeason: apdmSeason(),
   apdmSteps: apdmSteps(),
   apdmReviews: apdmReviews(),
+  apdmTotora: apdmTotora(),
 };

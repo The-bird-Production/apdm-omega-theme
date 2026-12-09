@@ -15,7 +15,8 @@
 // Le menu mobile utilise l'offcanvas de Bootstrap (JS chargé globalement
 // par le CMS, via data-bs-toggle).
 
-const BOOKING_URL = 'https://au-pied-du-morclan-chatel.amenitiz.io/fr/booking/room';
+// Page Réserver du site (widget Tot-Ora, bloc apdmTotora).
+const BOOKING_URL = '/book';
 
 const SEASON_SCRIPT = `(function(){
   if (window.__apdmSeasonReady) return; window.__apdmSeasonReady = true;
@@ -91,7 +92,7 @@ export default function Header({ menu = [], pathname = '/' }) {
 
           <div className="apdm-nav__actions">
             <SeasonSwitch />
-            <a className="btn btn-primary apdm-nav__book" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+            <a className="btn btn-primary apdm-nav__book" href={BOOKING_URL}>
               Réserver
             </a>
             <button

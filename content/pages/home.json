@@ -13,10 +13,11 @@
         "videoUrl": "/themes/apdm/video/fond.webm",
         "posterUrl": "/themes/apdm/img/2026/poster.jpg",
         "summerImageUrl": "/themes/apdm/img/2026/ete.jpg",
-        "bookingUrl": "https://au-pied-du-morclan-chatel.amenitiz.io/fr/booking/room",
-        "bookingNote": "Réservation en direct, sans frais de plateforme · paiement sécurisé Amenitiz · chèques-vacances ANCV acceptés",
+        "bookingUrl": "#reserver",
+        "bookingNote": "Réservation en direct, sans frais de plateforme · confirmation sous 48 h · chèques-vacances ANCV acceptés",
         "ratingValue": "4,96 / 5",
-        "ratingLabel": "53 avis Google & Airbnb"
+        "ratingLabel": "53 avis Google & Airbnb",
+        "ctaLabel": "Voir les disponibilités et les prix"
       }
     },
     {
@@ -387,49 +388,63 @@
       },
       "children": [
         {
-          "type": "heading",
-          "props": {
-            "level": 2
-          },
-          "content": "Réserver en direct, sans commission"
-        },
-        {
-          "type": "paragraph",
-          "content": "Vous réservez directement auprès de nous via Amenitiz : meilleur tarif, et un vrai contact avant votre arrivée."
-        },
-        {
-          "type": "apdmSteps",
-          "props": {
-            "steps": "Réservation|Acompte de 25 %|Votre réservation est confirmée dès réception.\nJ-30|Solde automatique|Prélevé par carte 30 jours avant l'arrivée.\nAvant l'arrivée|Caution 500 €|Simple pré-autorisation sur votre carte, rien n'est débité.\nJour J|Accueil sur place|Notre intervenante vous remet les clés et ses bons plans."
-          }
-        },
-        {
-          "type": "paragraph",
-          "content": "Carte bancaire · virement · PayPal · chèques-vacances ANCV · 3× sans frais sur demande · assurance annulation Chapka"
-        },
-        {
-          "type": "buttons",
-          "props": {
-            "align": "left"
-          },
+          "type": "columns",
           "children": [
             {
-              "type": "button",
-              "props": {
-                "url": "https://au-pied-du-morclan-chatel.amenitiz.io/fr/booking/room",
-                "variant": "primary",
-                "openInNewTab": true
-              },
-              "content": "Voir le calendrier et les tarifs"
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "props": {
+                    "level": 2
+                  },
+                  "content": "Choisissez vos dates, on s'occupe du reste"
+                },
+                {
+                  "type": "paragraph",
+                  "content": "Le calendrier affiche nos disponibilités et nos prix en temps réel. Vous réservez directement auprès de nous, sans frais de plateforme, et vous avez un vrai contact avant votre arrivée."
+                },
+                {
+                  "type": "apdmSteps",
+                  "props": {
+                    "steps": "Demande|Carte préautorisée|Nous confirmons sous 48 h, sinon rien n'est débité.\nConfirmation|Acompte de 25 %|Prélevé à la confirmation de votre réservation.\nJ-30|Solde|Réglé 30 jours avant l'arrivée.\nJour J|Accueil sur place|Notre intervenante vous remet les clés et ses bons plans."
+                  }
+                },
+                {
+                  "type": "paragraph",
+                  "content": "Carte bancaire · virement · chèques-vacances ANCV · caution 500 € par préautorisation"
+                },
+                {
+                  "type": "buttons",
+                  "props": {
+                    "align": "left"
+                  },
+                  "children": [
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "https://api.whatsapp.com/send?phone=33767677333",
+                        "variant": "outline",
+                        "openInNewTab": true
+                      },
+                      "content": "Une question ? WhatsApp"
+                    }
+                  ]
+                }
+              ]
             },
             {
-              "type": "button",
-              "props": {
-                "url": "/book",
-                "variant": "outline",
-                "openInNewTab": false
-              },
-              "content": "Comment réserver"
+              "type": "column",
+              "children": [
+                {
+                  "type": "apdmTotora",
+                  "props": {
+                    "widgetId": "wdg_jTbIstseH4E_hs_J",
+                    "origin": "https://book.tot-ora.fr",
+                    "fallbackLabel": "Ouvrir la réservation"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -516,7 +531,7 @@
           "children": [
             {
               "type": "paragraph",
-              "content": "Automatiquement 30 jours avant l'arrivée sur la carte enregistrée (Amenitiz Pay / Stripe). Virement, PayPal et chèques-vacances ANCV possibles."
+              "content": "30 jours avant l'arrivée. Vérifiez le plafond de votre carte. Virement et chèques-vacances ANCV possibles."
             }
           ]
         },

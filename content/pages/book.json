@@ -1,38 +1,82 @@
 {
-  "title": "Reserver",
+  "title": "Réserver",
   "body": [
     {
-      "type": "cover",
-      "props": { "imageUrl": "/themes/apdm/img/banner.jpg", "overlayOpacity": 40, "minHeight": "90vh" },
-      "children": [
-        { "type": "heading", "props": { "level": 1 }, "content": "Reserver" },
-        { "type": "paragraph", "content": "Réservez votre séjour et profitez des meilleurs tarifs sur notre plateforme sécurisée © Amenitiz" }
-      ]
-    },
-    {
       "type": "heading",
-      "props": { "level": 2 },
-      "content": "Les étapes de votre réservation :"
+      "props": {
+        "level": 1
+      },
+      "content": "Réserver votre séjour"
     },
     {
-      "type": "bulletListItem",
-      "content": "Réservation confirmée à réception des 25% d'acompte"
-    },
-    {
-      "type": "bulletListItem",
-      "content": "J-30 règlement automatique du solde via CB"
-    },
-    {
-      "type": "bulletListItem",
-      "content": "Pré-autorisation automatique de 500€ via CB (caution)"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sur demande, autres modes de règlement (Virement, Chèques Vacances, 3 fois sans frais)"
-    },
-    {
-      "type": "embed",
-      "props": { "url": "https://au-pied-du-morclan-chatel.amenitiz.io/fr/booking/room", "height": 700 }
+      "type": "columns",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Choisissez vos dates dans le calendrier : disponibilités et prix en temps réel, réservation directe sans frais de plateforme."
+            },
+            {
+              "type": "heading",
+              "props": {
+                "level": 2
+              },
+              "content": "Les étapes de votre réservation"
+            },
+            {
+              "type": "apdmSteps",
+              "props": {
+                "steps": "Demande|Carte préautorisée|Nous confirmons sous 48 h, sinon rien n'est débité.\nConfirmation|Acompte de 25 %|Prélevé à la confirmation de votre réservation.\nJ-30|Solde|Réglé 30 jours avant l'arrivée.\nJour J|Accueil sur place|Notre intervenante vous remet les clés et ses bons plans."
+              }
+            },
+            {
+              "type": "paragraph",
+              "content": "Caution de 500 € par préautorisation sur votre carte (rien n'est débité). Sur demande : virement ou chèques-vacances ANCV."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/faq",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "Questions fréquentes"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://api.whatsapp.com/send?phone=33767677333",
+                    "variant": "text",
+                    "openInNewTab": true
+                  },
+                  "content": "Nous écrire sur WhatsApp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "apdmTotora",
+              "props": {
+                "widgetId": "wdg_jTbIstseH4E_hs_J",
+                "origin": "https://book.tot-ora.fr",
+                "fallbackLabel": "Ouvrir la réservation"
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

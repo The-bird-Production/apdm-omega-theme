@@ -53,7 +53,7 @@ reste du contenu.
   (couleurs, bannière vidéo ou photo, contenus saisonniers). Le choix du
   visiteur est mémorisé ; par défaut hiver d'octobre à avril, été de mai à
   septembre.
-- **Header sticky** avec bouton « Réserver » (Amenitiz) et menu mobile
+- **Header sticky** avec bouton « Réserver » (page `/book`) et menu mobile
   (offcanvas Bootstrap).
 - **Footer** clair ; lien WhatsApp corrigé (`33767677333`, l'ancien numéro
   n'avait pas l'indicatif) ; l'adresse e-mail personnelle du lien
@@ -95,6 +95,39 @@ l'accueil est rendu côté client (voir la doc Omega).
 Menu conseillé (`/admin/menu`, menu `main`) : Le logement `/lodge`,
 Réserver `/book`, Qui sommes-nous `/about-us`, FAQ `/faq`, Blog `/article`,
 Webcam `/webcam`, Contact `/contact`.
+
+## Version 3.1 — réservation Tot-Ora
+
+La réservation passe désormais par le **widget Tot-Ora** au lieu d'Amenitiz.
+
+- Nouveau bloc **`apdmTotora`** (slash-menu de l'éditeur) : il affiche le
+  calendrier de réservation Tot-Ora. Réglages : identifiant du widget
+  (`wdg_jTbIstseH4E_hs_J` par défaut), domaine (`https://book.tot-ora.fr`),
+  texte du lien de secours qui ouvre la réservation dans un nouvel onglet si
+  le calendrier ne se charge pas (vide = masqué). Dans l'éditeur, un cadre
+  remplace le calendrier ; il s'affiche sur le site publié.
+- **Bannière (`apdmHero`)** : si « Réservation » est une ancre (`#reserver`,
+  la valeur par défaut), la bannière affiche un bouton qui descend jusqu'au
+  widget ; une URL complète (`https://…`) réaffiche l'ancien formulaire de
+  dates.
+- **Header** : le bouton « Réserver » mène à `/book`.
+- **Contenu de démarrage** : `home.json` (section « Réserver » en deux
+  colonnes : étapes + widget) et `book.json` (page Réserver avec le widget)
+  ne mentionnent plus Amenitiz.
+
+### Mettre à jour le site existant
+
+Les pages déjà en base ne sont jamais écrasées par l'installeur. Après la
+mise à jour du thème :
+
+1. **`/book`** : dans `/admin/page/edit/book`, supprimez le bloc « Intégrer »
+   qui pointe vers Amenitiz et insérez à la place un bloc `apdmTotora`
+   (ou renommez/supprimez la page puis réinstallez le thème pour importer
+   la nouvelle).
+2. **Accueil** : dans le bloc bannière, remplacez le lien Amenitiz du champ
+   « Réservation » par `#reserver` ; dans la bande « reserver », remplacez le
+   bouton « Voir le calendrier et les tarifs » par un bloc `apdmTotora`
+   (ou renommez la page `home` et réinstallez).
 
 ## Composants non éditables
 

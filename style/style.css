@@ -100,8 +100,9 @@ body {
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 }
+/* (height: 100% retiré : il limitait le header « sticky » à la hauteur de l'écran) */
 body, html {
-  height: 100%;
+  min-height: 100%;
 }
 
 hr {
@@ -11303,3 +11304,80 @@ h1, h2, h3, .h1, .h2, .h3,
 .bn-editor:not([contenteditable="true"]) .ProseMirror-selectednode > :after,
 .bn-editor:not([contenteditable="true"]) .ProseMirror-selectednode > .bn-block-content > :after,
 .bn-editor:not([contenteditable="true"]) .bn-block-content .ProseMirror-selectednode:after { content: none !important; }
+
+/* ---------- bloc apdmTotora (widget de réservation Tot-Ora) ---------- */
+.apdm-totora {
+  background: var(--apdm-paper);
+  border: 1px solid var(--apdm-line);
+  border-radius: 22px;
+  padding: 10px;
+  box-shadow: 0 20px 50px rgba(12, 74, 72, .14);
+  width: 100%;
+  flex: 1 1 auto;
+  max-width: 540px;
+  min-width: 0;
+}
+.apdm-totora [data-stayora-widget] { min-height: 560px; display: flex; flex-direction: column; justify-content: center; }
+.apdm-totora [data-stayora-widget]:not([data-stayora-mounted])::before {
+  content: "Chargement du calendrier…";
+  text-align: center;
+  color: var(--apdm-muted);
+  font-size: .95rem;
+}
+.apdm-totora iframe { width: 100% !important; max-width: 100% !important; border-radius: 14px; }
+.apdm-totora__fallback { margin: 10px 0 4px; text-align: center; font-size: .85rem; color: var(--apdm-muted); }
+.apdm-totora__placeholder {
+  display: grid;
+  gap: 6px;
+  place-content: center;
+  min-height: 220px;
+  text-align: center;
+  border: 2px dashed var(--apdm-line);
+  border-radius: 14px;
+  color: var(--apdm-muted);
+}
+.apdm-totora__placeholder b { color: var(--apdm-fir-deep); }
+
+/* Bouton de la bannière quand la réservation se fait par le widget */
+.apdm-hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+  max-width: 760px;
+  background: var(--apdm-paper);
+  border: 1px solid var(--apdm-line);
+  border-radius: 18px;
+  padding: 14px 16px;
+  box-shadow: 0 14px 40px rgba(12, 74, 72, .12);
+}
+.apdm-hero-cta .btn { padding: .9em 1.6em; font-size: 1.05rem; }
+.apdm-hero-cta p { flex: 1 1 240px; margin: 0; font-size: .85rem; color: var(--apdm-muted); }
+
+/* Conteneurs (bande, saison, colonnes) : pas de retrait d'imbrication de
+   BlockNote (24 px par niveau) sur le site public, sinon le contenu
+   rétrécit à chaque niveau, surtout sur téléphone. */
+.bn-editor:not([contenteditable="true"]) .bn-block:has(> * > :is([data-content-type="apdmBand"], [data-content-type="apdmSeason"], [data-content-type="columns"], [data-content-type="column"])) > .bn-block-group,
+.bn-editor:not([contenteditable="true"]) .bn-block:has(> * > :is([data-content-type="apdmBand"], [data-content-type="apdmSeason"], [data-content-type="columns"], [data-content-type="column"])) + .bn-block-group {
+  margin-left: 0;
+}
+/* La colonne qui contient le widget Tot-Ora prend la largeur dont le
+   calendrier a besoin (520 px + cadre) ; l'autre colonne prend le reste. */
+@media (min-width: 768px) {
+  .bn-block:has(> * > [data-content-type='columns']) + .bn-block-group > .bn-block-outer:has([data-content-type="apdmTotora"]),
+  .bn-block:has(> * > [data-content-type='columns']) > .bn-block-group > .bn-block-outer:has([data-content-type="apdmTotora"]) { flex: 0 1 540px; }
+}
+
+/* Le CMS insère le header dans un <div> : c'est ce conteneur qui doit être
+   « sticky », sinon le header défile avec son parent et disparaît. */
+div:has(> .apdm-nav) { position: sticky; top: 0; z-index: 1030; }
+div:has(> .apdm-nav .offcanvas.show), div:has(> .apdm-nav .offcanvas.showing), div:has(> .apdm-nav .offcanvas.hiding) { z-index: 1046; }
+/* Étapes de réservation dans une colonne : 2 par ligne */
+.omega-column .apdm-steps,
+.bn-block-outer .bn-block-outer .apdm-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 480px) { .bn-block-outer .bn-block-outer .apdm-steps { grid-template-columns: 1fr; } }
+/* Sur téléphone, le calendrier passe avant le texte de sa section */
+@media (max-width: 767.98px) {
+  .bn-block:has(> * > [data-content-type='columns']) + .bn-block-group > .bn-block-outer:has([data-content-type="apdmTotora"]),
+  .bn-block:has(> * > [data-content-type='columns']) > .bn-block-group > .bn-block-outer:has([data-content-type="apdmTotora"]) { order: -1; }
+}
