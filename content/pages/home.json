@@ -9,15 +9,15 @@
         "titleSummer": "L'été en terrasse, *au cœur* de Châtel",
         "subWinter": "Appartement de 58 m² pour 6 personnes, grande terrasse plein sud-ouest et vue sur la vallée d'Abondance, à 20 m de la télécabine de Super-Châtel.",
         "subSummer": "Appartement de 58 m² pour 6 personnes, terrasse de plus de 40 m², couchers de soleil sur la vallée d'Abondance et Multipass offert pour profiter de la montagne.",
-        "facts": "6 voyageurs\n2 chambres\nTerrasse sud-ouest\nh:Retour ski aux pieds\ne:Multipass offert\nParking privé gratuit\nMénage inclus",
+        "facts": "6 voyageurs\n2 chambres\nTerrasse et balcon 40 m²\nh:Retour ski aux pieds\ne:Multipass offert\nParking collectif\nMénage inclus",
         "videoUrl": "/themes/apdm/video/fond.webm",
         "posterUrl": "/themes/apdm/img/2026/poster.jpg",
         "summerImageUrl": "/themes/apdm/img/2026/ete.jpg",
         "bookingUrl": "#reserver",
+        "ctaLabel": "Voir les disponibilités et les prix",
         "bookingNote": "Réservation en direct, sans frais de plateforme · confirmation sous 48 h · chèques-vacances ANCV acceptés",
         "ratingValue": "4,96 / 5",
-        "ratingLabel": "53 avis Google & Airbnb",
-        "ctaLabel": "Voir les disponibilités et les prix"
+        "ratingLabel": "53 avis Google & Airbnb"
       }
     },
     {
@@ -61,7 +61,7 @@
             },
             {
               "type": "bulletListItem",
-              "content": "Inclus : wifi, couettes et oreillers, ménage de fin de séjour, parking privé"
+              "content": "Inclus : wifi, ménage de fin de séjour"
             },
             {
               "type": "buttons",
@@ -170,6 +170,7 @@
                   "props": {
                     "url": "/themes/apdm/img/2026/acces.jpg",
                     "caption": "Télécabine de Super-Châtel à gauche, accès au local à skis à droite.",
+                    "showPreview": true,
                     "previewWidth": 1200
                   }
                 }
@@ -261,6 +262,7 @@
                   "props": {
                     "url": "/themes/apdm/img/2026/hiver.jpg",
                     "caption": "",
+                    "showPreview": true,
                     "previewWidth": 1200
                   }
                 }
@@ -329,6 +331,7 @@
                   "props": {
                     "url": "/themes/apdm/img/2026/coucher.jpg",
                     "caption": "",
+                    "showPreview": true,
                     "previewWidth": 1200
                   }
                 }
@@ -492,7 +495,7 @@
           "children": [
             {
               "type": "paragraph",
-              "content": "Couettes et oreillers, wifi, condiments de base. Les draps, serviettes et torchons ne sont pas fournis : location possible sur place (16 € par personne). Ménage de fin de séjour inclus : merci de laisser la cuisine rangée et la vaisselle propre."
+              "content": "Couettes et oreillers, wifi, condiments de base (dont le renouvellement est au bon vouloir de chacun). Les draps, serviettes et torchons ne sont pas fournis : location possible sur place (16 € par personne). Ménage de fin de séjour inclus : merci de laisser la cuisine rangée et la vaisselle propre."
             }
           ]
         },
@@ -576,8 +579,9 @@
             {
               "type": "image",
               "props": {
-                "url": "/themes/apdm/img/2026/enseigne.jpg",
+                "url": "https://backend-omega.aupieddumorclan.fr/image/cfbdede6e3f628d4cb68d1e0dfa37ca2.jpg",
                 "caption": "",
+                "showPreview": true,
                 "previewWidth": 1200
               }
             }

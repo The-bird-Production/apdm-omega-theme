@@ -1,0 +1,82 @@
+{
+  "title": "Book",
+  "body": [
+    {
+      "type": "heading",
+      "props": {
+        "level": 1
+      },
+      "content": "Book your stay"
+    },
+    {
+      "type": "columns",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Pick your dates in the calendar: real-time availability and prices, direct booking with no platform fees."
+            },
+            {
+              "type": "heading",
+              "props": {
+                "level": 2
+              },
+              "content": "How your booking works"
+            },
+            {
+              "type": "apdmSteps",
+              "props": {
+                "steps": "Request|Card pre-authorised|We confirm within 48 hours, otherwise nothing is charged.\nConfirmation|25% deposit|Charged when your booking is confirmed.\n30 days before|Balance|Paid 30 days before arrival.\nArrival day|On-site welcome|Our local host hands you the keys and her best tips."
+              }
+            },
+            {
+              "type": "paragraph",
+              "content": "€500 security deposit by pre-authorisation on your card (nothing is charged). On request: bank transfer or ANCV holiday vouchers."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/faq",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "FAQ"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://api.whatsapp.com/send?phone=33767677333",
+                    "variant": "text",
+                    "openInNewTab": true
+                  },
+                  "content": "Message us on WhatsApp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "apdmTotora",
+              "props": {
+                "widgetId": "wdg_jTbIstseH4E_hs_J",
+                "origin": "https://book.tot-ora.fr",
+                "fallbackLabel": "Open the booking page"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

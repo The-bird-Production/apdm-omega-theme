@@ -3,9 +3,19 @@
   "body": [
     {
       "type": "cover",
-      "props": { "imageUrl": "/themes/apdm/img/banner.jpg", "overlayOpacity": 40, "minHeight": "90vh" },
+      "props": {
+        "imageUrl": "/themes/apdm/img/banner.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
       "children": [
-        { "type": "heading", "props": { "level": 1 }, "content": "Nous contacter" }
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "Nous contacter"
+        }
       ]
     },
     {
@@ -14,15 +24,118 @@
         {
           "type": "column",
           "children": [
-            { "type": "paragraph", "content": "Email : contact@aupieddumorclan.fr" },
-            { "type": "paragraph", "content": "Téléphone : +33 7 67 67 73 33" },
-            { "type": "paragraph", "content": "Adresse : 41 Chemin de sous le Crêt, 74390 Châtel" }
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Email :",
+                  "styles": {
+                    "bold": true
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " contact@aupieddumorclan.fr",
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Téléphone :",
+                  "styles": {
+                    "bold": true
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " +33 7 67 67 73 33",
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Adresse :",
+                  "styles": {
+                    "bold": true
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " 41 chemin de sous le Crêt, 74390 Châtel",
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://api.whatsapp.com/send?phone=33767677333",
+                    "variant": "primary",
+                    "openInNewTab": true
+                  },
+                  "content": "Nous écrire sur WhatsApp"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "mailto:contact@aupieddumorclan.fr",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "Écrire un e-mail"
+                }
+              ]
+            }
           ]
         },
         {
           "type": "column",
           "children": [
-            { "type": "contactForm" }
+            {
+              "type": "paragraph",
+              "content": "Pour vérifier les disponibilités et réserver, le plus simple est notre calendrier en ligne."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/book",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "Voir le calendrier"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://goo.gl/maps/HQskL1znhDuLMiRo6",
+                    "variant": "text",
+                    "openInNewTab": true
+                  },
+                  "content": "Itinéraire Google Maps"
+                }
+              ]
+            }
           ]
         }
       ]

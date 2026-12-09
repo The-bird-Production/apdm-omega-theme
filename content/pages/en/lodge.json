@@ -1,0 +1,345 @@
+{
+  "title": "Lodge",
+  "body": [
+    {
+      "type": "cover",
+      "props": {
+        "imageUrl": "/themes/apdm/img/aupieddumorclan-petitdej.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
+      "children": [
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "The apartment"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "gallery",
+              "children": [
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/656805193cc99b6cfb251b7a9de3aa01.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/a80f285071bb1a2453bd51cf872b7636.jfif",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/ff51662d55a0b8057cbf62e8d449bfd0.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/9945dd1dba951c888e553416518cb328.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/71f4930649acd4238aed833c13e0ec56.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/c9684ca32b5d4e12c99a4d708067eefd.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/80823a454218273a555e13f56cc32696.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/d30fc7c874267b03c51bef6beccc5a0f.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/3de9eec5be828fe5626d576e1707fbf8.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/ae75d59400977e28f405bc0fe00e9da0.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/0933c2b3657e92c824ff0d61cbb27c1f.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/dbe798af3c444701a5dc7b4b7f498a8a.jfif",
+                    "alt": "Au Pied du Morclan"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "props": {
+                "level": 2
+              },
+              "content": "Welcome to Au Pied du Morclan"
+            },
+            {
+              "type": "paragraph",
+              "content": "We are delighted to welcome you to our apartment. You will love it for its ideal location right in the heart of the village centre, a stone's throw from the Super-Châtel gondola. You can ski right back to the door! It is on the 2nd floor on the car park side and, on the mountain side, on the same level as the ski lockers. The south-west facing terrace offers a magnificent, sunny view of the village and the Abondance valley. The residence has free private parking, though spaces are unassigned."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/book",
+                    "variant": "primary",
+                    "openInNewTab": false
+                  },
+                  "content": "Book"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://www.youtube.com/watch?v=5-kNZr2hkbI",
+                    "variant": "outline",
+                    "openInNewTab": true
+                  },
+                  "content": "Virtual tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "props": {
+        "level": 2
+      },
+      "content": "Amenities"
+    },
+    {
+      "type": "accordion",
+      "children": [
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Kitchen",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Microwave"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Oven"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Induction hob"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Fridge with freezer compartment"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Dishwasher"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Kettle"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Filter coffee maker + Nespresso"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Citrus juicer"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Hand blender"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Toaster"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Fondue set"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Raclette grill"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Vacuum cleaner"
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Living room",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Smart TV"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Soundbar"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Wi-Fi"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Board games"
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Bathroom",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Heated towel rail"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Washer-dryer"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Hairdryer"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Separate WC"
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Terrace",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Garden furniture"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Deckchairs"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Electric grill"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Parasol"
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Master bedroom",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "King size bed (160x200 cm)"
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Second bedroom",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "4 single beds (90x200 cm)"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Vanity unit with washbasin"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Plenty of storage"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

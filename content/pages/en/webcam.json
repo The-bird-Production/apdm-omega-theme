@@ -1,0 +1,33 @@
+{
+  "title": "Webcam",
+  "body": [
+    {
+      "type": "cover",
+      "props": {
+        "imageUrl": "/themes/apdm/img/banner.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
+      "children": [
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "Webcam"
+        },
+        {
+          "type": "paragraph",
+          "content": "Live view of Le Morclan, a stone's throw from the apartment"
+        }
+      ]
+    },
+    {
+      "type": "embed",
+      "props": {
+        "url": "https://app.webcam-hd.com/chatel/morclan",
+        "height": 500
+      }
+    }
+  ]
+}

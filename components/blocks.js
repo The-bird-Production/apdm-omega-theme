@@ -290,11 +290,19 @@ const apdmBand = createReactBlockSpec(
 /* ------------------------------------------------------------------ */
 /* apdmSeason : n'affiche ses enfants qu'en hiver ou qu'en été */
 
+// Saisons acceptées : hiver/ete (valeurs du thème), winter/summer (pages
+// anglaises), été avec accent.
+function normSeason(v) {
+  const s = String(v || '').trim().toLowerCase();
+  return s === 'ete' || s === 'été' || s === 'summer' || s === 'e' ? 'ete' : 'hiver';
+}
+
 function SeasonBlock({ block, editor }) {
   useEffect(() => { initSeason(); }, []);
+  const only = normSeason(block.props.only);
   return (
-    <div className="apdm-season" data-only={block.props.only}>
-      {editor.isEditable && <span className="apdm-band__label">Visible seulement en {block.props.only === 'ete' ? 'été' : 'hiver'} : blocs en enfants (Tab)</span>}
+    <div className="apdm-season" data-only={only}>
+      {editor.isEditable && <span className="apdm-band__label">Visible seulement en {only === 'ete' ? 'été' : 'hiver'} : blocs en enfants (Tab)</span>}
       <PropFields block={block} editor={editor} fields={[['only', 'Saison', ['hiver', 'ete']]]} />
     </div>
   );

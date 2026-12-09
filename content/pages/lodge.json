@@ -3,68 +3,341 @@
   "body": [
     {
       "type": "cover",
-      "props": { "imageUrl": "/themes/apdm/img/aupieddumorclan-petitdej.jpg", "overlayOpacity": 40, "minHeight": "90vh" },
+      "props": {
+        "imageUrl": "/themes/apdm/img/aupieddumorclan-petitdej.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
       "children": [
-        { "type": "heading", "props": { "level": 1 }, "content": "Le logement" }
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "Le logement"
+        }
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Nous vous accueillons avec plaisir dans notre appartement : Au pied du Morclan. Vous apprécierez notre appartement pour sa situation idéale en plein cœur du centre village, à deux pas de la télécabine de super Chatel. Le retour des pistes peut se faire ski au pied ! Il est situé au 2ème étage côté parking et côté montagne au même niveau que les casiers à ski (plain pied). L'orientation de la terrasse Sud/Ouest vous offre une vue magnifique et ensoleillée sur le village et la vallée d'Abondance. La résidence dispose d'un parking privé gratuit, mais les places ne sont pas attribuées."
-    },
-    {
-      "type": "buttons",
-      "props": { "align": "left" },
+      "type": "columns",
       "children": [
-        { "type": "button", "props": { "url": "https://youtu.be/5-kNZr2hkbI", "variant": "outline", "openInNewTab": true }, "content": "Visite virtuelle" },
-        { "type": "button", "props": { "url": "/book", "variant": "primary", "openInNewTab": false }, "content": "Réserver" }
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "gallery",
+              "children": [
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/656805193cc99b6cfb251b7a9de3aa01.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/a80f285071bb1a2453bd51cf872b7636.jfif",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/ff51662d55a0b8057cbf62e8d449bfd0.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/9945dd1dba951c888e553416518cb328.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/71f4930649acd4238aed833c13e0ec56.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/c9684ca32b5d4e12c99a4d708067eefd.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/80823a454218273a555e13f56cc32696.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/d30fc7c874267b03c51bef6beccc5a0f.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/3de9eec5be828fe5626d576e1707fbf8.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/ae75d59400977e28f405bc0fe00e9da0.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/0933c2b3657e92c824ff0d61cbb27c1f.jpg",
+                    "alt": "Au Pied du Morclan"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "https://backend-omega.aupieddumorclan.fr/image/dbe798af3c444701a5dc7b4b7f498a8a.jfif",
+                    "alt": "Au Pied du Morclan"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "props": {
+                "level": 2
+              },
+              "content": "Bienvenue au Pied du Morclan"
+            },
+            {
+              "type": "paragraph",
+              "content": "Nous vous accueillons avec plaisir dans notre appartement. Vous l'apprécierez pour sa situation idéale en plein cœur du centre village, à deux pas de la télécabine de Super-Châtel. Le retour des pistes peut se faire skis aux pieds ! Il est situé au 2e étage côté parking et, côté montagne, au même niveau que les casiers à skis (de plain-pied). L'orientation de la terrasse sud-ouest vous offre une vue magnifique et ensoleillée sur le village et la vallée d'Abondance. La résidence dispose d'un parking privé gratuit, mais les places ne sont pas attribuées."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/book",
+                    "variant": "primary",
+                    "openInNewTab": false
+                  },
+                  "content": "Réserver"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://www.youtube.com/watch?v=5-kNZr2hkbI",
+                    "variant": "outline",
+                    "openInNewTab": true
+                  },
+                  "content": "Visite virtuelle"
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
       "type": "heading",
-      "props": { "level": 2 },
+      "props": {
+        "level": 2
+      },
       "content": "Équipement"
-    },
-    {
-      "type": "gallery",
-      "children": [
-        { "type": "galleryImage", "props": { "url": "/themes/apdm/img/aupieddumorclan-petitdej.jpg", "alt": "Au pied du Morclan" } },
-        { "type": "galleryImage", "props": { "url": "/themes/apdm/img/IMG_20220223_155310.jpg", "alt": "Au pied du Morclan" } },
-        { "type": "galleryImage", "props": { "url": "/themes/apdm/img/banner.jpg", "alt": "Au pied du Morclan" } }
-      ]
     },
     {
       "type": "accordion",
       "children": [
         {
           "type": "accordionItem",
-          "props": { "question": "Cuisine", "open": false },
-          "children": [{ "type": "paragraph", "content": "Décrivez ici l'équipement de la cuisine (plaques, four, réfrigérateur, lave-vaisselle...)." }]
+          "props": {
+            "question": "Cuisine",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Micro-ondes"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Four"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Plaque à induction"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Réfrigérateur + compartiment congélateur"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Lave-vaisselle"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Bouilloire"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Cafetière classique + Nespresso"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Presse-agrume"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Mixeur plongeant"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Grille-pain"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Appareil à fondue"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Appareil à raclette"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Aspirateur"
+            }
+          ]
         },
         {
           "type": "accordionItem",
-          "props": { "question": "Salon", "open": false },
-          "children": [{ "type": "paragraph", "content": "Décrivez ici le salon (canapé, télévision, wifi...)." }]
+          "props": {
+            "question": "Salon",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "TV connectée"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Barre de son"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Wifi"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Jeux de société"
+            }
+          ]
         },
         {
           "type": "accordionItem",
-          "props": { "question": "Salle de bain", "open": false },
-          "children": [{ "type": "paragraph", "content": "Décrivez ici la salle de bain (douche, sèche-serviette...)." }]
+          "props": {
+            "question": "Salle de bain",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Radiateur sèche-serviettes"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Machine à laver / séchante"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Sèche-cheveux"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "WC séparé"
+            }
+          ]
         },
         {
           "type": "accordionItem",
-          "props": { "question": "Terrasse", "open": false },
-          "children": [{ "type": "paragraph", "content": "Décrivez ici la terrasse (exposition, mobilier extérieur...)." }]
+          "props": {
+            "question": "Terrasse",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Salon de jardin"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Transats"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Grill électrique"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Parasol"
+            }
+          ]
         },
         {
           "type": "accordionItem",
-          "props": { "question": "Chambre parentale", "open": false },
-          "children": [{ "type": "paragraph", "content": "Décrivez ici la chambre parentale (literie, rangements...)." }]
+          "props": {
+            "question": "Chambre parentale",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "Lit King Size 160x200"
+            }
+          ]
         },
         {
           "type": "accordionItem",
-          "props": { "question": "Deuxième chambre", "open": false },
-          "children": [{ "type": "paragraph", "content": "Décrivez ici la deuxième chambre (literie, rangements...)." }]
+          "props": {
+            "question": "Deuxième chambre",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "bulletListItem",
+              "content": "4 couchages 90x200"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Meuble vasque"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Nombreux rangements"
+            }
+          ]
         }
       ]
     }

@@ -96,6 +96,49 @@ Menu conseillé (`/admin/menu`, menu `main`) : Le logement `/lodge`,
 Réserver `/book`, Qui sommes-nous `/about-us`, FAQ `/faq`, Blog `/article`,
 Webcam `/webcam`, Contact `/contact`.
 
+## Version 3.2 — pages françaises et anglaises
+
+Le thème contient désormais **toutes les pages du site, en français et en
+anglais**, reprises du contenu en ligne (relevé le 9 décembre 2026),
+nettoyées et mises à jour (réservation Tot-Ora, plus aucune mention
+d'Amenitiz, de Chapka ni de PayPal) :
+
+| Page | Français | Anglais |
+| --- | --- | --- |
+| Accueil | `content/pages/home.json` | `content/pages/en/home.json` |
+| Le logement | `lodge.json` | `en/lodge.json` |
+| Réserver (widget Tot-Ora) | `book.json` | `en/book.json` |
+| FAQ | `faq.json` | `en/faq.json` |
+| Qui sommes-nous | `about-us.json` | `en/about-us.json` |
+| Contact | `contact.json` | `en/contact.json` |
+| Webcam | `webcam.json` | `en/webcam.json` |
+
+Les pages françaises sont à la racine de `content/pages/`, les pages
+anglaises dans `content/pages/en/` (même nom de fichier = même adresse).
+
+### Tout réimporter
+
+1. Dans `/admin/page`, supprimez les anciennes pages (FR et EN). La page
+   `home-2025` (ancienne sauvegarde) n'est pas reprise.
+2. **Pages françaises** : Pages → Importer → « Pages du thème », langue
+   **Français**, tout cocher, Importer (ou réinstallez le thème).
+3. **Pages anglaises** :
+   - avec un Omega CMS qui gère les dossiers de langue du thème (voir
+     ci-dessous) : même écran, langue **English** ; elles sont aussi
+     importées automatiquement à l'installation du thème ;
+   - sinon : Pages → Importer → « Importer des fichiers », langue
+     **English**, et choisissez les 7 fichiers de `content/pages/en/`.
+     ⚠ Ne pas utiliser « Pages du thème » en English sans cette prise en
+     charge : ce sont alors les pages françaises qui seraient importées
+     en anglais.
+
+La prise en charge de `content/pages/<langue>/` est une petite
+modification d'Omega CMS (`PageImport.ts`, `InstallTheme.ts`,
+`ImportPagesController.ts`) livrée à part (`omega-theme-pages-locale.patch`).
+
+Le bloc `apdmSeason` accepte aussi `winter` / `summer` (en plus de
+`hiver` / `ete`).
+
 ## Version 3.1 — réservation Tot-Ora
 
 La réservation passe désormais par le **widget Tot-Ora** au lieu d'Amenitiz.

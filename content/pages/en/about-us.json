@@ -1,0 +1,83 @@
+{
+  "title": "About us",
+  "body": [
+    {
+      "type": "cover",
+      "props": {
+        "imageUrl": "/themes/apdm/img/IMG_20220223_155310.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
+      "children": [
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "About us"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "props": {
+                "url": "https://api-preprod.aupieddumorclan.fr/image/d7a608ccebe0a0352c699bfaf12a2481.jpeg",
+                "caption": "",
+                "showPreview": true,
+                "previewWidth": 589
+              }
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "props": {
+                "level": 2
+              },
+              "content": "Who we are"
+            },
+            {
+              "type": "paragraph",
+              "content": "We are Julien and Jennifer. We fell in love with Châtel when we were 18 years old. Since then, we have spent many stays there in every season. As a couple, with the kids, as a family, with friends, during school holidays or outside of them: it's always wonderful! In September 2021, our dream came true. We found our cosy retreat right in the heart of the resort."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/contact",
+                    "variant": "primary",
+                    "openInNewTab": false
+                  },
+                  "content": "Contact us"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/book",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "Book"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

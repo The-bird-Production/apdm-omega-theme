@@ -1,0 +1,144 @@
+{
+  "title": "Contact us",
+  "body": [
+    {
+      "type": "cover",
+      "props": {
+        "imageUrl": "/themes/apdm/img/banner.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
+      "children": [
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "Contact us"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Email:",
+                  "styles": {
+                    "bold": true
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " contact@aupieddumorclan.fr",
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Phone:",
+                  "styles": {
+                    "bold": true
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " +33 7 67 67 73 33",
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Address:",
+                  "styles": {
+                    "bold": true
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " 41 chemin de sous le Crêt, 74390 Châtel",
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://api.whatsapp.com/send?phone=33767677333",
+                    "variant": "primary",
+                    "openInNewTab": true
+                  },
+                  "content": "Message us on WhatsApp"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "mailto:contact@aupieddumorclan.fr",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "Send an email"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "To check availability and book, the easiest way is our online calendar."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/book",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "See the calendar"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://goo.gl/maps/HQskL1znhDuLMiRo6",
+                    "variant": "text",
+                    "openInNewTab": true
+                  },
+                  "content": "Google Maps directions"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

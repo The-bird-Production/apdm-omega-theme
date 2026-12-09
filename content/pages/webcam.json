@@ -3,14 +3,31 @@
   "body": [
     {
       "type": "cover",
-      "props": { "imageUrl": "/themes/apdm/img/banner.jpg", "overlayOpacity": 40, "minHeight": "90vh" },
+      "props": {
+        "imageUrl": "/themes/apdm/img/banner.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
       "children": [
-        { "type": "heading", "props": { "level": 1 }, "content": "Webcam" }
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "Webcam"
+        },
+        {
+          "type": "paragraph",
+          "content": "Le Morclan en direct, à deux pas de l'appartement"
+        }
       ]
     },
     {
       "type": "embed",
-      "props": { "url": "https://app.webcam-hd.com/chatel/morclan", "height": 500 }
+      "props": {
+        "url": "https://app.webcam-hd.com/chatel/morclan",
+        "height": 500
+      }
     }
   ]
 }

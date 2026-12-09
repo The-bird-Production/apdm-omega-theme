@@ -1,0 +1,252 @@
+{
+  "title": "FAQ",
+  "body": [
+    {
+      "type": "cover",
+      "props": {
+        "imageUrl": "/themes/apdm/img/banner.jpg",
+        "overlayOpacity": 30,
+        "minHeight": "50vh"
+      },
+      "children": [
+        {
+          "type": "heading",
+          "props": {
+            "level": 1
+          },
+          "content": "FAQ"
+        },
+        {
+          "type": "paragraph",
+          "content": "Everything you need to know before your stay"
+        }
+      ]
+    },
+    {
+      "type": "accordion",
+      "children": [
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "How do I book the apartment?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "It's very simple: on the Book page, choose your arrival date then your departure date in the calendar, enter the number of guests and follow the steps. Your card is pre-authorised: we confirm your request within 48 hours, otherwise nothing is charged."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Is my booking final?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Your booking is final once we have confirmed it (within 48 hours) and the 25% deposit has been charged, after you have accepted the terms and conditions."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "When do I pay the balance?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "The balance is paid 30 days before your arrival. Please check your card's payment limit. You can also pay the balance by bank transfer or with ANCV holiday vouchers."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Do the owners accept holiday vouchers (chèques-vacances)?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "We are affiliated with ANCV and can accept them for the payment of the balance of your stay."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Do I have to pay the tourist tax?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Yes. The tourist tax will be added to your booking total. Only adults are subject to the tourist tax."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "What are the general rental conditions?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "You can find the general rental conditions at the bottom of the website."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "What house rules must be respected?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "We have set a few simple house rules so that your stay goes as smoothly as possible. You will find them in our welcome booklet when you arrive in the apartment. Please make sure to read them."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "What is provided?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "We leave some basic condiments at your disposal (oil, salt, pepper, etc.), which guests are welcome to replenish. Each bed has a duvet and a pillow. Bed linen, bath towels and tea towels are not provided (rental available on site: €16 per person). Wi-Fi is included."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Who will welcome us on site?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Our local host will welcome you and show you around the apartment when you arrive. Her phone number will be sent to you so you can contact her a few days before your arrival. She will be happy to answer any questions on site and give you great advice on discovering Châtel and its surroundings."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "What are the arrival and departure times?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "On your arrival day, you can access the apartment as soon as it is ready (to be arranged with our local host). On your departure day, please vacate the premises by 10 am at the latest. You will do the check-out inspection and hand back the keys."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Can I stay with my pet?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Pets are not allowed in the apartment."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Is cleaning included?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "End-of-stay cleaning is included. We kindly ask you to leave the apartment in a normal state: kitchen tidied up, dishes washed."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Is the apartment accessible to people with reduced mobility?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Unfortunately, although there is a lift, the apartment does not meet accessibility (PRM) standards."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Where can I park?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "The residence has a private car park; spaces are not numbered and not guaranteed. We advise you to arrive early enough to find a spot. You can also book a space in the municipal underground car park 300 m away."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Who are we?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "We are Julien and Jennifer, and we offer you a comfortable, cosy apartment in Châtel. We are supported by a local host on site. Welcome to Au Pied du Morclan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "buttons",
+      "props": {
+        "align": "left"
+      },
+      "children": [
+        {
+          "type": "button",
+          "props": {
+            "url": "/book",
+            "variant": "primary",
+            "openInNewTab": false
+          },
+          "content": "Book"
+        },
+        {
+          "type": "button",
+          "props": {
+            "url": "/contact",
+            "variant": "outline",
+            "openInNewTab": false
+          },
+          "content": "Contact us"
+        }
+      ]
+    }
+  ]
+}

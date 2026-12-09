@@ -1,0 +1,650 @@
+{
+  "title": "Au pied du Morclan",
+  "body": [
+    {
+      "type": "apdmHero",
+      "props": {
+        "eyebrow": "▲ 1,200 m · Portes du Soleil · Résidence Les Rhododendrons",
+        "titleWinter": "Ski-in, ski-out, *in the heart* of Châtel",
+        "titleSummer": "Summer on the terrace, *in the heart* of Châtel",
+        "subWinter": "58 sqm apartment for 6 people, large south-west facing terrace with views of the Abondance valley, 20 m from the Super-Châtel gondola.",
+        "subSummer": "58 sqm apartment for 6 people, terrace of over 40 sqm, sunsets over the Abondance valley and free Multipass to enjoy the mountains.",
+        "facts": "6 guests\n2 bedrooms\nTerrace and balcony 40 sqm\nh:Ski-in ski-out\ne:Free Multipass\nShared parking\nCleaning included",
+        "videoUrl": "/themes/apdm/video/fond.webm",
+        "posterUrl": "/themes/apdm/img/2026/poster.jpg",
+        "summerImageUrl": "/themes/apdm/img/2026/ete.jpg",
+        "bookingUrl": "#book",
+        "ctaLabel": "See availability and prices",
+        "bookingNote": "Direct booking, no platform fees · confirmation within 48 hours · ANCV holiday vouchers accepted",
+        "ratingValue": "4.96 / 5",
+        "ratingLabel": "53 Google & Airbnb reviews"
+      }
+    },
+    {
+      "type": "apdmFacts",
+      "props": {
+        "items": "58 sqm|3 rooms · sleeps 6 · 40 sqm terrace\n20 m|from the Super-Châtel gondola\n2nd|floor, lift, ground-level ski lockers\nh:600 km|of Portes du Soleil slopes\ne:Lakes|Vonnes, Lake Geneva: swimming and walks\nMultipass|free in summer · activities included"
+      }
+    },
+    {
+      "type": "columns",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "props": {
+                "level": 2
+              },
+              "content": "A cocoon of wood and light"
+            },
+            {
+              "type": "paragraph",
+              "content": "Large wood-panelled living room, open-plan kitchen with dishwasher and a table for six, sunny terrace facing the Abondance valley. Ski back from the slopes and drop everything in the locker, on the same level as the apartment."
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Master bedroom: 160×200 bed, plenty of storage"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Kids' / friends' bedroom: 4 single beds 90×200 in bunks, washbasin"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Shower room: walk-in shower, washer-dryer, heated towel rail; separate WC"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Balcony + south-west facing terrace of over 40 sqm"
+            },
+            {
+              "type": "bulletListItem",
+              "content": "Included: wifi, end-of-stay cleaning"
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "https://youtu.be/5-kNZr2hkbI",
+                    "variant": "outline",
+                    "openInNewTab": true
+                  },
+                  "content": "Virtual tour"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/lodge",
+                    "variant": "text",
+                    "openInNewTab": false
+                  },
+                  "content": "The apartment in detail"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "gallery",
+              "children": [
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/salon.jpg",
+                    "alt": "Wood-panelled living room with sofa and armchairs"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/terrasse2.jpg",
+                    "alt": "Terrace with set table facing the mountains"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/chambre.jpg",
+                    "alt": "Master bedroom with 160 cm bed"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/dortoir.jpg",
+                    "alt": "Bedroom with bunk beds"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/cuisine.jpg",
+                    "alt": "Open kitchen with glass partition"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/sdb.jpg",
+                    "alt": "Shower room with walk-in shower"
+                  }
+                },
+                {
+                  "type": "galleryImage",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/salon2.jpg",
+                    "alt": "Living room with large windows overlooking the mountain"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "apdmBand",
+      "props": {
+        "tone": "sky",
+        "anchor": "location"
+      },
+      "children": [
+        {
+          "type": "columns",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/acces.jpg",
+                    "caption": "Super-Châtel gondola on the left, ski locker access on the right.",
+                    "showPreview": true,
+                    "previewWidth": 1200
+                  }
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "props": {
+                    "level": 2
+                  },
+                  "content": "Everything within walking distance"
+                },
+                {
+                  "type": "paragraph",
+                  "content": "Right in the village centre, Résidence Les Rhododendrons, 41 chemin de sous le Crêt. Leave the car in the car park all week."
+                },
+                {
+                  "type": "bulletListItem",
+                  "content": "Super-Châtel gondola 20 m away: walk there, ski back via the 'La Combe' slope"
+                },
+                {
+                  "type": "bulletListItem",
+                  "content": "Shops, restaurants and tourist office at the end of the street"
+                },
+                {
+                  "type": "bulletListItem",
+                  "content": "Free private parking (unassigned spaces) or municipal underground car park 300 m away"
+                },
+                {
+                  "type": "bulletListItem",
+                  "content": "Morgins (Switzerland) a few minutes away, Lake Geneva less than an hour away"
+                },
+                {
+                  "type": "buttons",
+                  "props": {
+                    "align": "left"
+                  },
+                  "children": [
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "https://goo.gl/maps/HQskL1znhDuLMiRo6",
+                        "variant": "outline",
+                        "openInNewTab": true
+                      },
+                      "content": "Google Maps directions"
+                    },
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "/webcam",
+                        "variant": "text",
+                        "openInNewTab": false
+                      },
+                      "content": "Le Morclan webcam"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "props": {
+        "level": 2
+      },
+      "content": "What to do from the apartment?"
+    },
+    {
+      "type": "apdmSeason",
+      "props": {
+        "only": "hiver"
+      },
+      "children": [
+        {
+          "type": "columns",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/hiver.jpg",
+                    "caption": "",
+                    "showPreview": true,
+                    "previewWidth": 1200
+                  }
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "props": {
+                    "level": 3
+                  },
+                  "content": "The Portes du Soleil from your doorstep"
+                },
+                {
+                  "type": "paragraph",
+                  "content": "Super-Châtel, Linga, Pré-la-Joux and the whole Franco-Swiss Portes du Soleil ski area. Days off skiing: Lavey thermal baths, Bex salt mines."
+                },
+                {
+                  "type": "buttons",
+                  "props": {
+                    "align": "left"
+                  },
+                  "children": [
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "https://www.portesdusoleil.com/en-hiver/plan-des-pistes",
+                        "variant": "outline",
+                        "openInNewTab": true
+                      },
+                      "content": "Piste map"
+                    },
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "/article",
+                        "variant": "text",
+                        "openInNewTab": false
+                      },
+                      "content": "Our outing ideas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "apdmSeason",
+      "props": {
+        "only": "ete"
+      },
+      "children": [
+        {
+          "type": "columns",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "props": {
+                    "url": "/themes/apdm/img/2026/coucher.jpg",
+                    "caption": "",
+                    "showPreview": true,
+                    "previewWidth": 1200
+                  }
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "props": {
+                    "level": 3
+                  },
+                  "content": "Free Multipass, the mountains are yours"
+                },
+                {
+                  "type": "paragraph",
+                  "content": "In summer, the Portes du Soleil Multipass is included: pedestrian lifts, swimming pool, activities. Hiking, mountain biking, the smugglers' trail, Aquaparc du Bouveret, and Lake Geneva within driving distance."
+                },
+                {
+                  "type": "buttons",
+                  "props": {
+                    "align": "left"
+                  },
+                  "children": [
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "https://chatel.com",
+                        "variant": "outline",
+                        "openInNewTab": true
+                      },
+                      "content": "Tourist office"
+                    },
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "/article",
+                        "variant": "text",
+                        "openInNewTab": false
+                      },
+                      "content": "Our outing ideas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "apdmBand",
+      "props": {
+        "tone": "sun",
+        "anchor": "book"
+      },
+      "children": [
+        {
+          "type": "columns",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "props": {
+                    "level": 2
+                  },
+                  "content": "Pick your dates, we take care of the rest"
+                },
+                {
+                  "type": "paragraph",
+                  "content": "The calendar shows our availability and prices in real time. You book directly with us, with no platform fees, and you have a real contact before you arrive."
+                },
+                {
+                  "type": "apdmSteps",
+                  "props": {
+                    "steps": "Request|Card pre-authorised|We confirm within 48 hours, otherwise nothing is charged.\nConfirmation|25% deposit|Charged when your booking is confirmed.\n30 days before|Balance|Paid 30 days before arrival.\nArrival day|On-site welcome|Our local host hands you the keys and her best tips."
+                  }
+                },
+                {
+                  "type": "paragraph",
+                  "content": "Credit card · bank transfer · ANCV holiday vouchers · €500 security deposit by pre-authorisation"
+                },
+                {
+                  "type": "buttons",
+                  "props": {
+                    "align": "left"
+                  },
+                  "children": [
+                    {
+                      "type": "button",
+                      "props": {
+                        "url": "https://api.whatsapp.com/send?phone=33767677333",
+                        "variant": "outline",
+                        "openInNewTab": true
+                      },
+                      "content": "A question? WhatsApp"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "apdmTotora",
+                  "props": {
+                    "widgetId": "wdg_jTbIstseH4E_hs_J",
+                    "origin": "https://book.tot-ora.fr",
+                    "fallbackLabel": "Open the booking page"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "apdmBand",
+      "props": {
+        "tone": "paper",
+        "anchor": "reviews"
+      },
+      "children": [
+        {
+          "type": "heading",
+          "props": {
+            "level": 2
+          },
+          "content": "They say it better than we do"
+        },
+        {
+          "type": "apdmReviews",
+          "props": {
+            "scores": "Airbnb|4.93|29 reviews, 93% 5-star|https://www.airbnb.com/rooms/53093651/reviews|Guest favourite|Accuracy 5.0, Cleanliness 4.9, Communication 4.9, Location 4.9, Check-in 4.8, Value 4.8\nGoogle|5.0|24 reviews, all 5-star|https://www.google.com/maps/place/Au+pied+du+Morclan/@46.2673321,6.842407,17z/data=!4m8!3m7!1s0x478ea3993ccd0e51:0x21412992f3d03e3b!8m2!3d46.2673321!4d6.842407!9m1!1b1||",
+            "reviews": "*Airbnb|February 2026|Suzie|You can go here with your eyes closed! Ideal location, in the heart of Châtel. With two toddlers, we loved doing everything on foot. The apartment is even bigger than in the photos. A true cosy, warm cocoon with a breathtaking view.\nAirbnb|January 2026|Jason|20 metres from the ski lift. The ski locker is on the same level as the lift, so no stairs: truly ski in/out. A fantastic stay.\nGoogle||Véronique V.|We enjoyed the terrace with its magnificent view, sunny from the afternoon onwards, and very pretty sunsets. Having the Multipass with the accommodation is a real plus.\nAirbnb|July 2026|Daniel|Very nice, clean apartment with everything you need. Ideally located. Highly recommended in both summer and winter.\nGoogle||Pierre W.|The apartment is very clean, bright and decorated with great taste. Claire's welcome is perfect. This cosy little nest is truly top-notch!\nAirbnb|June 2025|Alexis|We enjoyed the great weather on the large terrace and admired this sublime view! Julien was a very responsive and pleasant host.\nGoogle||Cécile M.|Very well equipped, with its large terrace offering a lovely view of the village and the valley. Central yet quiet. Well-deserved 5 stars!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "props": {
+        "level": 2
+      },
+      "content": "Before you come"
+    },
+    {
+      "type": "accordion",
+      "children": [
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "What is provided?",
+            "open": true
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Duvets and pillows, wifi, basic condiments (replenished by guests as they see fit). Bed linen, towels and tea towels are not provided: rental available on site (€16 per person). End-of-stay cleaning included: please leave the kitchen tidy and the dishes clean."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Check-in and check-out times",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Check-in as soon as the apartment is ready, to be arranged with our local host. Check-out by 10 am at the latest, with inventory check and key handover."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Where can I park?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "Free private parking at the residence (unassigned, not guaranteed: arrive early) or a bookable space in the municipal underground car park 300 m away."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "When is the balance charged?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "30 days before arrival. Please check your card limit. Bank transfer and ANCV holiday vouchers also accepted."
+            }
+          ]
+        },
+        {
+          "type": "accordionItem",
+          "props": {
+            "question": "Are pets allowed?",
+            "open": false
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "content": "No, pets are not allowed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "buttons",
+      "props": {
+        "align": "left"
+      },
+      "children": [
+        {
+          "type": "button",
+          "props": {
+            "url": "/faq",
+            "variant": "text",
+            "openInNewTab": false
+          },
+          "content": "All questions"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "props": {
+                "url": "https://backend-omega.aupieddumorclan.fr/image/dbe7ef50b2904614296042a548edd0a3.jpg",
+                "caption": "",
+                "showPreview": true,
+                "previewWidth": 1200
+              }
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "props": {
+                "level": 2
+              },
+              "content": "Your hosts, Julien and Jennifer"
+            },
+            {
+              "type": "paragraph",
+              "content": "We fell in love with Châtel when we were 18. As a couple, with the kids, with friends, in every season: we keep coming back. In September 2021, we found our cocoon here. On site, our local host welcomes you and shares her favourite places."
+            },
+            {
+              "type": "buttons",
+              "props": {
+                "align": "left"
+              },
+              "children": [
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/about-us",
+                    "variant": "outline",
+                    "openInNewTab": false
+                  },
+                  "content": "About us"
+                },
+                {
+                  "type": "button",
+                  "props": {
+                    "url": "/contact",
+                    "variant": "text",
+                    "openInNewTab": false
+                  },
+                  "content": "Contact us"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "props": {
+        "level": 2
+      },
+      "content": "The Châtel notebook"
+    },
+    {
+      "type": "articleList",
+      "props": {
+        "count": 4,
+        "columns": 4,
+        "buttonLabel": "Read"
+      }
+    }
+  ]
+}
